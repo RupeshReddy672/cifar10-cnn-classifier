@@ -1,0 +1,22 @@
+{
+ "val_accuracy": {
+  "Linear": 0.4142,
+  "MLP": 0.5524,
+  "CNN": 0.8718,
+  "CNN + augmentation": 0.8936
+ },
+ "best_model": "CNN + augmentation",
+ "test_accuracy": 0.8892,
+ "per_class_test_accuracy": {
+  "cat": 0.755,
+  "bird": 0.832,
+  "dog": 0.84,
+  "deer": 0.891,
+  "horse": 0.911,
+  "truck": 0.919,
+  "airplane": 0.921,
+  "frog": 0.932,
+  "ship": 0.938,
+  "automobile": 0.953
+ }
+}
