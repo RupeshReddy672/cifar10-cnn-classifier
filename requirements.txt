@@ -4,5 +4,5 @@
 torch==2.15.0
 numpy==2.5.3
 pandas==3.0.5
-pillow==13.0.0.post1
+pillow>=11.0,<14  # range: the exact local build (13.0.0.post1) is not on PyPI for Linux
 streamlit==1.68.0

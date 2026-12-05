@@ -1,6 +1,6 @@
 # CIFAR-10 Image Classifier: a CNN Written from Scratch in PyTorch
 
-**Live app:** LIVE_APP_LINK
+**Live app:** [cifar10-cnn-rr672.streamlit.app](https://cifar10-cnn-rr672.streamlit.app/) (free hosting: if it is asleep, click "Yes, get this app back up" and wait about a minute)
 
 A convolutional neural network, with its training loop written by hand in PyTorch, that sorts small photos into 10 classes (airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck). It is compared against two models that only see raw pixels, tested once on 10,000 images it never saw, and served in a Streamlit app where you can try your own photos.
 
